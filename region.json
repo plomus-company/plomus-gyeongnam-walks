@@ -1,0 +1,49 @@
+{
+  "slug":"gyeongnam",
+  "name":"경남",
+  "en":"GYEONGNAM",
+  "tag":"남해의 바닷바람에서 남강의 달빛까지",
+  "places":[
+    {
+      "name":"거제 바람의 언덕",
+      "en":"Windy Hill",
+      "theme":"island",
+      "model":"windmill",
+      "time":"morning",
+      "item":"종이풍차",
+      "fact":"거제 도장포마을 뒤편 언덕에 올라 보세요. 풀밭 위 풍차 너머로 남해의 섬들이 보여요.",
+      "question":"바람의 언덕이 자리한 거제의 마을은 어디일까요?",
+      "answers":["동피랑마을","도장포마을","다랭이마을"],
+      "correct":1
+    },
+    {
+      "name":"통영 강구안",
+      "en":"Gangguan Harbor",
+      "theme":"city",
+      "model":"ship",
+      "time":"dusk",
+      "item":"거북선 모형",
+      "fact":"통영 강구안에는 이순신 장군을 기리며 실제 크기로 복원한 거북선이 있어요. 둥근 등판을 눈여겨보세요.",
+      "question":"강구안에 있는 거북선은 누구를 기리기 위해 복원했을까요?",
+      "answers":["이순신 장군","강감찬 장군","김시민 장군"],
+      "correct":0
+    },
+    {
+      "name":"진주성",
+      "en":"Jinjuseong Fortress",
+      "theme":"river",
+      "model":"fort",
+      "time":"night",
+      "item":"남강 유등",
+      "fact":"진주성의 돌 성벽을 따라가면 촉석루가 나와요. 누각 아래로 남강이 흐르고 밤에는 불빛이 물결에 일렁여요.",
+      "question":"진주성 촉석루 아래로 흐르는 강은 무엇일까요?",
+      "answers":["섬진강","금강","남강"],
+      "correct":2
+    }
+  ],
+  "sources":[
+    "https://www.geoje.go.kr/ec/board/view.geoje?boardId=BBS_0000030&dataSid=306360909&menuCd=DOM_000009103005000000&paging=ok&startPage=17",
+    "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=fa700893-0a41-4ed5-8512-60ecba52e20e",
+    "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=15aab52d-107e-4a7e-a38b-30fc4e5227a2"
+  ]
+}
