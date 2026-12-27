@@ -1,3 +1,100 @@
+// Compressed scenic distances. The playable path and collision coordinates stay local.
+const field6=[{"lat":34.743,"lon":128.663,"name":"거제 바람의 언덕","values":[[482,388,350,301,214,142,72,16,30,23,23,0,10,53,83,65,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[507,388,298,230,168,110,69,20,0,0,0,0,0,6,72,73,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[472,454,338,245,168,111,79,30,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[348,434,360,254,175,79,32,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[247,366,403,264,158,92,53,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[217,337,436,324,198,96,55,26,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[236,377,373,271,174,72,32,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[286,400,313,212,152,92,52,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[257,374,308,242,183,153,83,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[324,393,378,287,281,235,154,63,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[390,483,473,407,383,312,235,114,87,29,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[494,555,513,411,337,249,270,214,156,57,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[535,490,451,344,248,189,237,302,206,107,47,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[399,386,315,315,218,152,170,264,246,129,86,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[287,325,288,219,162,106,131,215,206,99,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[264,230,229,218,114,69,108,204,216,117,54,7,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[191,141,111,105,71,40,88,191,263,221,154,91,7,0,0,0,3,61,66,33,46,43,0,0,0,0,0,0,0,0,0,0,0],[222,132,72,29,9,28,104,117,186,269,206,107,20,49,40,40,23,68,137,69,84,47,11,0,0,0,0,0,0,0,0,0,0],[215,147,61,12,0,14,57,69,86,170,216,127,34,0,3,0,6,66,59,0,12,17,14,8,0,0,0,0,0,0,0,0,0],[134,92,26,0,0,0,20,9,13,62,88,72,20,0,0,0,0,5,7,3,38,0,0,0,0,0,0,0,0,0,0,0,0],[49,29,6,0,0,9,6,0,0,0,0,0,0,0,0,0,0,0,0,2,65,0,0,2,69,0,0,0,0,0,0,0,0],[21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,72,15,0,0,25,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0],[11,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[35,54,61,33,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[79,129,170,112,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[155,197,226,164,32,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[237,165,150,102,80,33,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[177,81,75,50,56,114,121,76,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[132,21,10,0,48,163,233,125,52,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[67,0,0,0,4,95,148,58,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[94,0,0,0,0,0,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[32,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]]},{"lat":34.844,"lon":128.424,"name":"통영 강구안","values":[[0,0,17,56,59,171,178,213,166,85,48,5,0,0,0,0,0,0,0,0,14,74,152,175,161,93,27,17,0,0,3,19,7],[0,17,42,7,58,125,147,205,150,65,20,0,0,0,0,0,0,0,0,0,17,51,133,159,132,49,21,1,0,0,17,20,0],[0,17,21,0,36,25,78,165,105,57,62,22,0,0,0,0,0,0,26,12,72,149,163,74,43,21,0,0,0,0,3,34,0],[0,22,0,0,0,0,69,157,149,122,125,58,38,18,0,0,0,27,31,27,108,182,131,75,20,20,0,0,0,0,11,22,0],[0,0,14,74,38,18,22,78,121,47,77,116,83,45,19,18,13,38,36,21,89,144,48,21,8,20,18,0,0,0,0,0,0],[0,0,18,62,82,80,58,59,86,11,24,62,29,22,55,78,77,98,84,58,62,103,28,0,0,2,0,0,0,0,0,0,0],[0,0,0,0,2,2,2,18,22,5,0,0,0,0,17,37,62,97,101,85,46,22,8,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,22,79,47,39,38,20,0,8,0,0,0,0,0,0,0,0],[0,0,0,0,34,14,24,0,18,0,0,0,0,0,0,0,0,0,22,62,100,104,26,6,0,0,0,0,0,0,0,0,0],[0,0,0,16,74,64,6,14,73,43,24,18,0,19,0,0,0,0,0,1,36,100,66,20,0,0,0,0,0,0,0,0,0],[0,0,0,58,84,6,0,1,93,123,59,70,5,25,20,44,0,0,0,0,15,42,42,21,6,0,0,0,0,0,0,0,0],[0,0,0,58,135,43,54,4,37,133,144,32,14,63,91,70,18,5,0,19,18,33,72,39,6,0,13,0,0,0,0,0,0],[16,22,38,20,63,115,102,45,20,95,67,34,53,114,138,130,45,0,0,1,20,54,76,98,65,6,0,0,0,0,0,0,0],[51,82,98,78,98,138,143,49,49,129,64,60,86,62,95,125,51,6,0,0,38,38,58,74,85,26,0,0,0,0,0,0,0],[93,158,158,173,217,205,183,135,109,180,145,100,45,36,63,43,27,20,19,0,2,67,107,113,66,38,7,0,0,0,0,0,0],[74,51,43,79,138,111,138,199,180,144,67,75,70,5,2,20,0,13,5,0,13,41,46,54,42,28,0,0,0,0,0,0,0],[40,0,0,17,57,42,57,103,83,117,65,21,74,44,0,21,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0],[22,0,0,0,57,24,20,21,21,75,63,6,41,35,0,0,0,0,33,5,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,17,43,19,0,15,37,65,19,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,54,59,44,56,64,5,0,35,46,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,0,0,0,0],[0,0,18,0,0,2,45,0,0,51,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,10,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,46],[0,0,0,0,0,0,0,0,0,0,15,35,24,19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,39],[0,0,19,0,0,0,0,0,0,0,0,0,40,20,20,5,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,19,33],[0,0,36,78,27,0,0,0,19,35,64,25,70,25,39,19,0,20,20,6,0,0,19,0,0,0,0,0,0,0,0,0,1],[39,0,16,61,1,0,15,35,54,79,99,98,65,40,60,59,20,40,39,25,20,25,0,0,0,0,0,0,0,0,0,0,0],[87,4,0,55,23,39,63,79,99,134,174,184,129,79,99,85,74,94,79,65,85,47,6,0,0,0,0,0,0,0,0,0,0],[25,0,0,17,41,96,139,158,198,238,254,205,159,105,174,125,140,86,42,69,100,45,0,0,0,0,0,0,0,0,0,0,0],[61,43,0,0,36,111,215,279,300,281,281,264,205,144,175,165,86,46,20,20,48,33,0,0,0,0,0,0,0,0,0,0,0],[16,100,4,0,76,151,256,241,181,166,176,241,245,199,215,191,111,60,54,11,68,85,0,0,0,0,0,0,0,0,0,0,0],[0,53,0,16,75,155,251,150,101,100,116,170,289,319,284,205,125,66,26,0,68,86,0,0,0,0,0,0,0,0,0,0,0],[43,16,0,16,100,172,186,86,60,60,95,155,250,390,370,251,146,95,85,65,28,105,46,0,0,0,0,0,0,0,0,0,0],[41,24,0,36,64,76,105,45,40,55,75,130,230,321,292,225,159,71,80,21,48,134,72,0,0,0,0,0,0,0,0,0,12]]},{"lat":35.189,"lon":128.078,"name":"진주성","values":[[61,79,121,28,52,100,192,133,80,47,80,40,40,68,140,106,101,139,151,113,72,47,62,115,38,20,20,20,40,53,37,20,20],[28,80,101,21,79,146,174,133,80,60,40,21,100,101,126,78,106,68,145,75,147,109,28,88,35,20,20,20,43,53,31,31,18],[72,100,47,20,46,106,120,93,126,80,26,54,106,146,119,92,46,73,68,77,90,104,38,82,38,20,20,20,30,59,60,39,20],[59,79,41,20,20,60,100,80,66,40,54,61,80,86,80,60,40,59,42,64,28,68,32,48,38,17,20,20,21,62,60,71,39],[20,26,26,20,20,20,66,100,68,34,34,40,40,46,74,40,20,25,20,26,27,43,54,20,32,20,20,20,20,20,32,46,42],[73,40,55,74,55,20,35,45,65,20,60,79,41,74,100,79,40,40,55,55,33,20,28,38,42,52,20,20,20,20,20,20,20],[79,76,118,120,75,20,45,55,35,60,100,100,59,81,85,85,75,73,82,115,88,73,22,20,20,20,20,33,20,20,20,20,20],[79,101,85,85,100,36,20,60,80,50,75,95,79,61,79,46,65,85,99,88,103,85,58,64,40,20,43,37,20,20,7,20,20],[64,95,96,81,40,25,20,24,25,65,105,84,61,64,45,25,61,76,114,94,54,42,69,20,51,34,43,20,20,20,20,20,20],[44,103,120,61,80,60,20,20,40,84,84,80,40,80,39,40,61,104,99,59,56,98,96,39,98,37,43,37,37,20,20,20,20],[40,75,135,81,40,24,20,40,40,44,100,79,40,64,24,61,81,82,65,98,98,135,80,96,83,40,77,60,57,20,20,20,20],[40,103,144,118,93,57,20,40,24,63,80,60,40,24,20,20,23,23,25,43,67,87,120,103,80,57,43,60,39,20,20,20,20],[40,82,104,139,80,97,37,20,37,40,63,64,56,20,20,20,20,20,20,20,60,42,61,62,78,62,57,20,20,34,20,20,20],[21,59,120,102,81,63,60,20,23,40,43,41,39,20,20,20,20,20,20,20,20,35,40,82,115,60,42,57,20,20,20,20,20],[58,59,136,81,97,95,38,20,20,20,20,20,22,20,20,20,20,20,20,20,20,22,25,62,100,80,80,58,58,22,20,20,20],[41,39,101,101,82,120,78,76,20,20,20,20,20,20,20,20,20,20,20,20,20,20,62,118,82,77,42,42,22,23,22,20,20],[79,21,61,101,40,82,118,100,40,40,60,20,20,20,20,21,40,20,19,2,0,0,46,98,60,78,75,55,38,37,20,20,20],[61,39,21,99,41,40,61,81,58,40,22,20,20,20,20,20,1,19,20,22,20,20,17,40,40,60,40,57,40,37,20,20,20],[61,41,20,41,40,60,119,61,40,21,40,20,20,20,20,19,19,20,20,20,20,20,20,5,60,20,40,20,21,20,20,20,20],[60,60,20,59,99,138,140,99,80,40,20,39,20,20,20,0,40,39,20,20,20,20,20,17,21,21,21,20,20,20,20,20,20],[40,58,40,21,99,101,81,100,60,59,40,21,39,20,20,1,78,40,20,20,20,20,20,20,2,20,20,37,20,20,20,20,20],[80,99,80,20,59,80,60,80,60,60,40,20,20,20,19,42,99,60,60,20,20,20,20,20,2,20,20,20,20,20,20,20,20],[80,80,40,20,59,60,40,40,60,60,20,20,20,20,0,103,140,120,98,60,20,20,20,18,20,20,20,20,20,20,20,20,20],[20,61,60,20,40,80,80,60,40,40,20,20,20,20,1,100,100,97,100,61,40,20,20,18,20,20,20,20,20,20,20,20,20],[20,38,40,21,39,60,40,40,20,20,20,20,20,0,42,60,59,59,61,58,20,20,21,20,0,20,20,20,20,20,20,20,20],[20,20,39,20,20,40,40,20,20,20,20,20,19,22,99,62,59,41,39,22,39,60,45,60,39,1,0,3,20,20,20,20,0],[20,20,20,20,20,20,20,20,20,20,20,20,22,79,79,118,41,100,41,58,60,43,100,76,59,59,40,40,1,1,0,2,40],[20,38,20,20,20,20,20,20,20,2,2,38,20,22,80,103,117,139,82,100,83,80,98,78,40,22,20,20,20,20,20,40,58],[42,20,20,20,20,20,20,20,20,42,42,22,20,58,79,117,61,117,78,98,100,58,42,62,60,56,57,20,20,20,20,40,25],[77,102,45,20,20,20,22,44,62,102,100,59,22,20,63,101,44,58,62,80,80,80,60,40,38,60,35,20,20,20,20,38,58],[75,58,99,98,100,83,97,120,120,80,60,58,58,20,41,119,99,77,41,60,44,58,58,60,40,22,20,20,20,20,20,20,22],[43,57,40,40,57,74,40,97,80,77,60,20,20,40,40,57,40,43,39,37,22,57,40,37,35,20,20,20,40,20,20,20,37],[40,40,40,43,44,63,43,43,63,43,23,24,60,59,44,83,60,80,43,41,20,37,43,23,20,20,20,20,40,43,37,23,20]]}]
+const photos6=[{"name":"The hill of wind in Geoje, S.Korea on February 10th, 2013.jpg","author":"Choi2451","license":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:The_hill_of_wind_in_Geoje,_S.Korea_on_February_10th,_2013.jpg","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","place":"거제 바람의 언덕","file":"field-0.jpg"},{"name":"Korea-Tongyeong Port-Turtle ship replica-02.jpg","author":"Junho Jung / Flickr","license":"CC BY-SA 3.0","url":"https://commons.wikimedia.org/wiki/File:Korea-Tongyeong_Port-Turtle_ship_replica-02.jpg","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","place":"통영 강구안","file":"field-1.jpg"},{"name":"Jinjuseong Fortress 03.jpg","author":"Bernard Gagnon","license":"CC0 1.0","url":"https://commons.wikimedia.org/wiki/File:Jinjuseong_Fortress_03.jpg","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/","place":"진주성","file":"field-2.jpg"}]
+const capital6=false
+const L6=(ko,en,ja,zh)=>[ko,en,ja,zh][capital6?li:0]
+const cover6=n=>photos6[n]?.file||('scenery-'+n+'.webp')
+function terrain6(id,isDusk){
+ const rows=field6[id].values,h=rows.flat(),base=Math.min(...h),span=Math.max(...h)-base
+ const tint=night?[0x16283b,0x253651,0x4b5268]:isDusk?[0x513f4e,0x906e6c,0xc69680]:[0x30594c,0x588080,0x93afb2]
+ const at=(u,v)=>{
+   const x=Math.min(31.999,Math.max(0,16+u)),z=Math.min(31.999,Math.max(0,16+v)),i=x|0,j=z|0
+   const a=rows[j],b=rows[j+1],s=x-i,t=z-j
+   return (a[i]*(1-s)+a[i+1]*s)*(1-t)+(b[i]*(1-s)+b[i+1]*s)*t
+ }
+ const N=gl?120:76,M=gl?22:14
+ const land=grid3(N,M,(j,k)=>{
+   const a=j*2*Math.PI/N,s=Math.sin(a),c=-Math.cos(a),f=k/M,r=1+f*14.7
+   const u=s*r,v=c*r,e=at(u,v),dist=54+f*94
+   const rise=(e-base)*Math.min(.081,42/Math.max(1,span))
+   const high=rise+(e>1?2.4:0)
+   const shade=Math.max(.58,Math.min(1.23,.90+(at(u+.55,v)-at(u-.55,v)+at(u,v+.55)-at(u,v-.55))*.0019))
+   return [s*dist,-1.5+Math.min(1,f*7)*high,25+c*dist,tint[Math.min(2,Math.floor(f*3))],shade]
+ },true)
+ land.name='DEM · '+field6[id].name
+ land.userData.terrain6=id
+}
+let inspecting6=false,running6=false,last6=''
+function escape6(t){return String(t).replace(/[&<>"']/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[k]))}
+function fieldPanel6(course,playing=false){
+ if(inspecting6||running6)return
+ const el=document.createElement('dialog'),q=s=>el.querySelector(s),close=()=>el.close()
+ el.className='field6'
+ el.setAttribute('aria-label','Korea Walks · Field notes')
+ inspecting6=true
+ const route6=capital6?Math.floor(course/3):course
+ const photo=photos6[course]||photos6.find((p,j)=>p&&capital6&&Math.floor(j/3)===route6)
+ const terrain=field6[course]
+ const link=(src,txt)=>'<a target="_blank" rel="noopener noreferrer" href="'+escape6(src)+'">'+escape6(txt)+'</a>'
+ const credit=photo?'<img alt="'+escape6(photo.place)+'" src="./'+photo.file+'"><div class="source6">'+link(photo.url,photo.name)+' · '+escape6(photo.author)+' · '+link(photo.licenseUrl,photo.license)+' · Wikimedia Commons</div>':''
+ el.innerHTML='<div class="heading6"><div><small>KOREA WALKS  /  FIELD NOTES</small><h2>'+escape6(photo?.place||terrain.name)+'</h2></div><button id="close6" aria-label="'+L6('닫기','Close','閉じる','关闭')+'">×</button></div>'+credit+
+ '<div class="data6"><b>'+L6('지형','Relief','地形','地形')+' · '+escape6(terrain.name)+'</b><span>'+terrain.lat.toFixed(3)+'° N　'+terrain.lon.toFixed(3)+'° E</span></div>'+
+ '<div id="relief6"></div><p>'+L6('주변 8 km를 250 m 간격으로 근사한 입체 지형입니다. 높이와 거리는 게임에 맞춰 조절했습니다.','8 km of relief at 250 m intervals. Heights and distances are scaled for play.','周辺8 kmを250 m間隔で近似。高さと距離はゲーム用に調整しています。','周边 8 公里按 250 米间隔采样，高度和距离已调整。')+'</p>'+
+ '<div class="source6">Jonathan de Ferranti · '+link('https://viewfinderpanoramas.org/dem3.html','Viewfinder Panoramas')+' / '+link('https://github.com/jaanga/terrain-de3-96-127','Jaanga')+' · '+link('./credits.txt',L6('전체 출처','Credits','出典','来源'))+'</div>'+
+ (!playing?'<button id="run6">'+L6('이 기기에서 성능 측정 · 10초','Run 10 s test','端末テスト · 10秒','设备测试 · 10 秒')+'</button><p id="stats6">'+escape6(last6||L6('게임 기록은 바뀌지 않으며 결과는 전송하지 않습니다.','Results stay on this screen. Game progress is unchanged.','結果は送信されません。','结果不会上传。'))+'</p>':'')
+ el.onclose=()=>{inspecting6=false;el.remove();dirty=true}
+ document.body.appendChild(el)
+ q('#close6').onclick=close
+ if(!playing)q('#run6').onclick=()=>{close();requestAnimationFrame(()=>bench6(course))}
+ el.showModal()
+ const rows=terrain.values,high=Math.max(...rows.flat()),low=Math.min(...rows.flat())
+ const coord=(x,y)=>[160+(x-y)*4.76,12+(x+y)*1.22+40-(rows[y][x]-low)*40/Math.max(150,high-low)]
+ let svg='<svg viewBox="0 0 320 136" role="img" aria-label="8 km terrain">'
+ for(let y=0;y<32;y+=2)for(let x=0;x<32;x+=2){
+   const v=rows[y][x],l=Math.min(73,Math.max(25,38+(v-low)*26/Math.max(100,high-low)+(v-rows[y+2][x])*.06))
+   const color='hsl('+(v<2?193:158)+' 36% '+l+'%)'
+   svg+='<path fill="'+color+'" stroke="'+color+'" stroke-width=".65" d="M'+coord(x,y)+'L'+coord(x+2,y)+' '+coord(x+2,y+2)+' '+coord(x,y+2)+'Z"/>'
+ }
+ const [cx,cy]=coord(16,16)
+ q('#relief6').innerHTML=svg+'<path stroke="#e6ff98" stroke-width="1.7" d="M'+cx+' '+cy+'v-25"/><circle fill="#e6ff98" cx="'+cx+'" cy="'+(cy-25)+'" r="4"/></svg>'
+}
+function bench6(course){
+ if(running6)return
+ running6=true
+ const panel=document.createElement('div'),stamp=[],started=performance.now()
+ const oldView=capital6?first:firstView
+ const oldRoute=capital6?route:i
+ panel.className='meter6'
+ panel.innerHTML='<span>3D · 10 s</span><button aria-label="Stop">×</button>'
+ document.body.appendChild(panel)
+ if(capital6){clean();makeScene(course);sky.style.background='linear-gradient('+colors[route][0]+','+colors[route][1]+' 62%)';document.body.className='play'}
+ else scene(course)
+ mode='profile';ui.style.display='none';cv.style.visibility='visible'
+ const finish=cancel=>{
+   running6=false;ui.style.display='';panel.remove()
+   if(capital6){first=oldView;home(oldRoute)}else{firstView=oldView;menu(oldRoute)}
+   if(cancel||stamp.length<3)return
+   const times=stamp.slice(1).map((t,i)=>t-stamp[i]).sort((a,b)=>a-b)
+   const fps=(stamp.length-1)*1000/(stamp.at(-1)-stamp[0])
+   last6=(gl?'WebGL 2':'CPU')+' · '+cv.width+' × '+cv.height+' · '+fps.toFixed(1)+' FPS · P95 '+times[Math.floor(times.length*.95)].toFixed(1)+' ms'
+   if(fps<(gl?28:17)&&budget.mode===0){budget.tier=0;budget.cool=100;resize();last6+=L6(' · 해상도를 낮췄습니다',' · Resolution reduced',' · 解像度を調整',' · 已降低分辨率')}
+   fieldPanel6(course)
+ }
+ panel.querySelector('button').onclick=()=>finish(true)
+ function frame(t){
+   if(!running6)return
+   if(document.hidden){finish(true);return}
+   const s=(t-started)*.001
+   if(s>=10){finish(false);return}
+   if(s>=1)stamp.push(t)
+   panel.querySelector('span').textContent=(gl?'WebGL 2':'CPU')+' · '+Math.ceil(10-s)+' s'
+   if(capital6){first=s>=5;elapsed=s;step=s*6;walking=true;pz=end+span*(1-s*.087);px=0;camera();draw()}
+   else{firstView=s>=5;walkPhase=s*6;stepRate=1;render(s,false,false,0,55-s*3.76,true)}
+   requestAnimationFrame(frame)
+ }
+ requestAnimationFrame(frame)
+}
+
 import * as T from 'three'
 // One compressed package. Decode once, then keep the colour tiles shared across routes.
 // Index 0..15 = paving, deck, path, grass, granite, basalt, masonry, timber,
@@ -8,7 +105,7 @@ const mobileView=()=>Math.min(innerWidth,innerHeight)<780
 const surfaceBudgetKey='plomus.quality.v1'
 try{const n=Number(localStorage.getItem(surfaceBudgetKey));if(n===1||n===2){budget.mode=n;budget.tier=n===1?0:2}}catch{}
 function resolutionRatio(gpu,w,h){
- const cap=(gpu?[425000,885000,1730000]:[131000,245000,465000])[budget.tier]
+ const cap=(gpu?[355000,810000,1730000]:[125000,217000,465000])[budget.tier]
  return Math.min(gpu?Math.min(devicePixelRatio,[1,1.5,2][budget.tier]):1,Math.sqrt(cap/(w*h)))
 }
 // Resolution steps have separate downgrade and recovery windows to avoid oscillation.
@@ -17,7 +114,7 @@ function sampleBudget(now,ms){
  if(budget.mode||dt>260||dt<=0||document.hidden)return
  if(budget.cool>0){budget.cool--;return}
  budget.cost=budget.cost*.84+ms*.16
- const high=budget.cost>(gl?22:32)||dt>(gl?46:80),low=budget.cost<(gl?12:15)&&dt<(gl?29:64)
+ const high=budget.cost>(gl?20:26)||dt>(gl?43:74),low=budget.cost<(gl?12:15)&&dt<(gl?29:64)
  budget.slow=high?budget.slow+1:Math.max(0,budget.slow-1)
  budget.fast=low?budget.fast+1:0
  if((budget.slow>=7&&budget.tier>0)||(budget.fast>100&&budget.tier<2)){
@@ -37,7 +134,7 @@ function qualityControl(button,languageIndex=0){
  const paint=()=>{button.textContent=words[0]+' · '+words[1+budget.mode];button.setAttribute?.('aria-label',button.textContent)}
  button.onclick=()=>{
   budget.mode=(budget.mode+1)%3;budget.tier=[1,0,2][budget.mode]
-  budget.fast=budget.slow=budget.last=budget.cool=0
+  budget.cost=budget.fast=budget.slow=budget.last=budget.cool=0
   try{localStorage.setItem(surfaceBudgetKey,String(budget.mode))}catch{}
   resize();dirty=true;paint()
  }
@@ -194,7 +291,7 @@ function mergeAccessories(node){
 const cv=document.querySelector('canvas'),v=(...x)=>new T.Vector3(...x),cam=new T.PerspectiveCamera(51,1,.1,250)
 let gl,ctx,sc,night,dusk,player,coins,legs,arms,clock=0,seed,spin=[],base,acc,grad
 const pi=Math.PI,R=()=>((seed=seed*16807%2147483647)/2147483647),pick=a=>a[Math.floor(R()*a.length)]
-try{if(cv.getContext('webgl2',{alpha:true,antialias:true,preserveDrawingBuffer:true}))gl=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:true,preserveDrawingBuffer:true})}catch{}
+try{if(cv.getContext('webgl2',{alpha:true,antialias:!(mobileView()&&typeof devicePixelRatio!=="undefined"&&devicePixelRatio>=2),preserveDrawingBuffer:true}))gl=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:!(mobileView()&&typeof devicePixelRatio!=="undefined"&&devicePixelRatio>=2),preserveDrawingBuffer:true})}catch{}
 if(!gl)ctx=cv.getContext('2d')
 function resize(){
  const w=innerWidth,h=innerHeight;cam.aspect=w/h
